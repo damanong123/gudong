@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>拍卖师 - 大厅</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div class="header-content">
+        <h1 class="game-title-small">🎩 拍卖师</h1>
+        <div class="user-info">
+          <span id="username-display">玩家</span>
+          <button id="logout-btn" class="btn btn-secondary btn-sm">退出</button>
+        </div>
+      </div>
+    </header>
+    
+    <main class="main-content">
+      <div class="stats-cards">
+        <div class="stat-card">
+          <div class="stat-icon">💰</div>
+          <div class="stat-content">
+            <div class="stat-label">当前资金</div>
+            <div class="stat-value" id="funds-display">¥0</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📈</div>
+          <div class="stat-content">
+            <div class="stat-label">累计盈亏</div>
+            <div class="stat-value" id="profit-display">¥0</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🎮</div>
+          <div class="stat-content">
+            <div class="stat-label">游戏次数</div>
+            <div class="stat-value" id="games-display">0</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lobby-actions">
+        <div class="action-card">
+          <h2>开始新游戏</h2>
+          <p>每局游戏包含5-8件拍卖品，与其他竞拍者竞争，考验你的眼力和判断力。</p>
+          <button id="start-game-btn" class="btn btn-primary btn-large">🎯 开始竞拍</button>
+        </div>
+        
+        <div class="tips-card">
+          <h3>💡 游戏提示</h3>
+          <ul class="tips-list">
+            <li>仔细阅读物品描述和隐藏线索</li>
+            <li>观察其他竞拍者的出价行为判断其类型</li>
+            <li>保守收藏家只在低价时出手</li>
+            <li>疯狂富豪对稀有物品情有独钟</li>
+            <li>情报商人似乎总能知道真实价值</li>
+            <li>有时放弃也是一种明智的选择</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="history-section">
+        <h3>📊 最近战绩</h3>
+        <div id="history-empty" class="empty-state">
+          <p>还没有游戏记录，开始你的第一场拍卖吧！</p>
+        </div>
+      </div>
+    </main>
+  </div>
+  
+  <script src="js/app.js"></script>
+</body>
+</html>

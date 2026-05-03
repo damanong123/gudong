@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>拍卖师 - 竞拍中</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header game-header">
+      <div class="header-content">
+        <div class="game-progress">
+          <span class="round-info">第 <span id="current-round">1</span> / <span id="total-rounds">5</span> 轮</span>
+          <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill" style="width: 20%"></div>
+          </div>
+        </div>
+        <div class="game-funds">
+          <span class="funds-label">可用资金</span>
+          <span class="funds-value" id="game-funds-display">¥100,000,000</span>
+        </div>
+      </div>
+    </header>
+    
+    <main class="game-main">
+      <!-- Auction Item -->
+      <div class="auction-stage">
+        <div class="item-display">
+          <div class="item-image-placeholder">
+            <span id="item-emoji">🏺</span>
+          </div>
+          <div class="item-details">
+            <h2 id="item-name">神秘物品</h2>
+            <div class="item-meta">
+              <span class="item-category" id="item-category">古董</span>
+              <span class="item-rarity" id="item-rarity">★★★☆☆</span>
+            </div>
+            <div class="item-estimate">
+              <span class="estimate-label">估价范围</span>
+              <span class="estimate-value" id="item-estimate">¥5,000,000 - ¥8,000,000</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="item-hints">
+          <h3>🔍 观察笔记</h3>
+          <ul id="hints-list" class="hints-list">
+            <li>这件物品看起来有些年头了</li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Auction Action Area -->
+      <div class="auction-action">
+        <div class="current-bid-section">
+          <div class="bid-label">当前出价</div>
+          <div class="bid-value" id="current-bid-display">¥1,000,000</div>
+        </div>
+        
+        <div class="bid-controls">
+          <div class="bid-input-group">
+            <input type="number" id="bid-input" class="bid-input" placeholder="输入出价金额">
+            <div class="quick-bids">
+              <button class="quick-bid-btn" data-increment="0.1">+10%</button>
+              <button class="quick-bid-btn" data-increment="0.2">+20%</button>
+              <button class="quick-bid-btn" data-increment="0.5">+50%</button>
+            </div>
+          </div>
+          
+          <div class="action-buttons">
+            <button id="bid-btn" class="btn btn-primary btn-large">💰 出价</button>
+            <button id="pass-btn" class="btn btn-secondary btn-large">🚪 放弃</button>
+          </div>
+        </div>
+        
+        <div id="error-message" class="error-message hidden"></div>
+      </div>
+      
+      <!-- Bidder Info -->
+      <div class="bidder-panel">
+        <h3>🎭 在场竞拍者</h3>
+        <div id="bidders-list" class="bidders-list">
+          <!-- Bidders will be added here -->
+        </div>
+      </div>
+    </main>
+    
+    <!-- Game Log -->
+    <div class="game-log">
+      <h4>📜 拍卖记录</h4>
+      <div id="log-container" class="log-container">
+        <p class="log-entry system">拍卖开始...</p>
+      </div>
+    </div>
+    
+    <!-- Result Modal -->
+    <div id="result-modal" class="modal hidden">
+      <div class="modal-content">
+        <h2 id="result-title">竞拍结果</h2>
+        <div id="result-content" class="result-content">
+          <!-- Result will be shown here -->
+        </div>
+        <button id="continue-btn" class="btn btn-primary btn-large">继续</button>
+      </div>
+    </div>
+    
+    <!-- Game Over Modal -->
+    <div id="gameover-modal" class="modal hidden">
+      <div class="modal-content large">
+        <h2>🎬 拍卖结束</h2>
+        <div class="final-stats">
+          <div class="final-stat">
+            <span class="final-label">总盈亏</span>
+            <span class="final-value" id="final-profit">¥0</span>
+          </div>
+          <div class="final-stat">
+            <span class="final-label">拍得物品</span>
+            <span class="final-value" id="final-items-won">0</span>
+          </div>
+        </div>
+        
+        <div class="items-summary">
+          <h3>拍品详情</h3>
+          <div id="items-summary-list" class="items-list">
+            <!-- Items will be shown here -->
+          </div>
+        </div>
+        
+        <button id="back-to-lobby-btn" class="btn btn-primary btn-large">返回大厅</button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="js/app.js"></script>
+</body>
+</html>
