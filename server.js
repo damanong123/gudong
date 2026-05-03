@@ -82,7 +82,7 @@ app.post('/api/register', (req, res) => {
     id: uuidv4(),
     username,
     password: hashedPassword,
-    funds: 100000000,
+    funds: 1000000000,
     profit: 0,
     gamesPlayed: 0,
     createdAt: new Date().toISOString()

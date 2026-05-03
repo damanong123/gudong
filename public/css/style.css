@@ -163,6 +163,16 @@ body {
   color: var(--text-primary);
 }
 
+.btn-danger {
+  background: linear-gradient(135deg, var(--danger-color), #DC2626);
+  color: white;
+}
+
+.btn-danger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.4);
+}
+
 .btn-block {
   width: 100%;
 }
@@ -428,6 +438,14 @@ body {
 /* Game Page */
 .game-header {
   background: var(--card-bg);
+}
+
+.game-header .header-content {
+  gap: 24px;
+}
+
+.game-header .header-content > :last-child {
+  margin-left: auto;
 }
 
 .game-progress {

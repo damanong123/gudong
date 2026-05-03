@@ -501,6 +501,22 @@ if (document.getElementById('bid-btn')) {
     window.location.href = '/lobby.html';
   });
   
+  // Exit game button
+  document.getElementById('exit-game-btn').addEventListener('click', async () => {
+    if (confirm('确定要退出当前游戏吗？本局进度将不会保存。')) {
+      try {
+        await apiRequest('/api/game/end', {
+          method: 'POST',
+          body: JSON.stringify({ gameId: gameState.gameId })
+        });
+      } catch (err) {
+        console.error('Failed to end game:', err);
+      }
+      localStorage.removeItem('current_game');
+      window.location.href = '/lobby.html';
+    }
+  });
+  
   // Initialize
   initGame();
 }
