@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>拍卖师 - 登录</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth-container">
+    <div class="auth-box">
+      <h1 class="game-title">🎩 拍卖师</h1>
+      <p class="game-subtitle">低价买入，高价卖出</p>
+      
+      <div class="auth-tabs">
+        <button class="tab-btn active" data-tab="login">登录</button>
+        <button class="tab-btn" data-tab="register">注册</button>
+      </div>
+      
+      <!-- Login Form -->
+      <form id="login-form" class="auth-form">
+        <div class="form-group">
+          <label for="login-username">用户名</label>
+          <input type="text" id="login-username" name="username" required placeholder="请输入用户名">
+        </div>
+        <div class="form-group">
+          <label for="login-password">密码</label>
+          <input type="password" id="login-password" name="password" required placeholder="请输入密码">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">登录</button>
+      </form>
+      
+      <!-- Register Form -->
+      <form id="register-form" class="auth-form hidden">
+        <div class="form-group">
+          <label for="register-username">用户名</label>
+          <input type="text" id="register-username" name="username" required placeholder="请输入用户名">
+        </div>
+        <div class="form-group">
+          <label for="register-password">密码</label>
+          <input type="password" id="register-password" name="password" required placeholder="请输入密码">
+        </div>
+        <div class="form-group">
+          <label for="register-confirm">确认密码</label>
+          <input type="password" id="register-confirm" name="confirm" required placeholder="请再次输入密码">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">注册</button>
+      </form>
+      
+      <div id="auth-error" class="error-message hidden"></div>
+    </div>
+    
+    <div class="game-info">
+      <h3>游戏规则</h3>
+      <ul>
+        <li>初始资金：1亿元</li>
+        <li>判断物品价值，低价买入</li>
+        <li>注意观察其他竞拍者的行为</li>
+        <li>拍下物品后会显示真实价值</li>
+      </ul>
+      <div class="bidder-info">
+        <h4>竞拍者类型：</h4>
+        <div class="bidder-card">
+          <span class="bidder-name">保守收藏家</span>
+          <p>只在价格低时出价</p>
+        </div>
+        <div class="bidder-card">
+          <span class="bidder-name">疯狂富豪</span>
+          <p>喜欢稀有物，不怕高价</p>
+        </div>
+        <div class="bidder-card">
+          <span class="bidder-name">情报商人</span>
+          <p>更容易识别真品</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="js/app.js"></script>
+</body>
+</html>

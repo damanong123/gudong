@@ -1,0 +1,165 @@
+{
+  "452164a5-636a-4962-939e-7167c56bdf26": {
+    "gameId": "452164a5-636a-4962-939e-7167c56bdf26",
+    "userId": "dd4210fc-a50f-4e14-a219-afa642341755",
+    "createdAt": "2026-05-03T07:20:11.292Z",
+    "totalRounds": 7,
+    "round": 1,
+    "items": [
+      {
+        "id": "3165fbef-3610-401f-a5fa-8b9cf3c6818c",
+        "name": "青花瓷瓶",
+        "category": "古董",
+        "rarity": 3,
+        "actualValue": 6970996,
+        "estimatedValue": 6317590,
+        "marketHeat": 0.5333637049894194,
+        "hints": [
+          "表面似乎有岁月的痕迹"
+        ],
+        "startingPrice": 3087820
+      },
+      {
+        "id": "88c17ed3-ef1f-4f2d-933a-e4aedd841953",
+        "name": "外星矿石",
+        "category": "科技",
+        "rarity": 4,
+        "actualValue": 32963891,
+        "estimatedValue": 22904037,
+        "marketHeat": 0.3722392519210036,
+        "hints": [
+          "技术含量似乎很高",
+          "这件物品在拍卖会上并不常见",
+          "行家可能会对此感兴趣"
+        ],
+        "startingPrice": 7914058
+      },
+      {
+        "id": "9a99a66e-88b7-409d-b693-c4f79b6da095",
+        "name": "复古手表",
+        "category": "收藏",
+        "rarity": 4,
+        "actualValue": 22474410,
+        "estimatedValue": 29089480,
+        "marketHeat": 0.8451361634984871,
+        "hints": [
+          "存世量稀少",
+          "这件物品在拍卖会上并不常见",
+          "最近这类物品热度不错"
+        ],
+        "startingPrice": 13012615
+      },
+      {
+        "id": "6b3a509f-1978-484f-bdf1-4596ee2b1aff",
+        "name": "达芬奇手稿",
+        "category": "古董",
+        "rarity": 5,
+        "actualValue": 152450096,
+        "estimatedValue": 118336480,
+        "marketHeat": 0.5803926808096256,
+        "hints": [
+          "工艺精湛，像是名家之作",
+          "这件物品在拍卖会上并不常见"
+        ],
+        "startingPrice": 37833663
+      },
+      {
+        "id": "dbadc550-9910-4e15-808f-63b2e129f12a",
+        "name": "神秘芯片",
+        "category": "科技",
+        "rarity": 5,
+        "actualValue": 33320590,
+        "estimatedValue": 33265241,
+        "marketHeat": 0.7713780785345563,
+        "hints": [
+          "来自某个神秘的实验室",
+          "这件物品在拍卖会上并不常见",
+          "最近这类物品热度不错"
+        ],
+        "startingPrice": 16433122
+      },
+      {
+        "id": "1443242b-1db8-4cf8-81ab-dc72eb8f220e",
+        "name": "稀世钻石",
+        "category": "珠宝",
+        "rarity": 5,
+        "actualValue": 134823799,
+        "estimatedValue": 92502647,
+        "marketHeat": 0.20519168215750652,
+        "hints": [
+          "让人移不开目光",
+          "这件物品在拍卖会上并不常见",
+          "行家可能会对此感兴趣",
+          "近期市场表现平平"
+        ],
+        "startingPrice": 41649171
+      },
+      {
+        "id": "290230fc-a47c-4216-ac81-1e5ce53c6564",
+        "name": "宋瓷茶具",
+        "category": "古董",
+        "rarity": 3,
+        "actualValue": 2898886,
+        "estimatedValue": 2049366,
+        "marketHeat": 0.6231339967718897,
+        "hints": [
+          "这件物品看起来有些年头了",
+          "行家可能会对此感兴趣"
+        ],
+        "startingPrice": 900862
+      }
+    ],
+    "currentItemIndex": 0,
+    "currentItem": {
+      "id": "3165fbef-3610-401f-a5fa-8b9cf3c6818c",
+      "name": "青花瓷瓶",
+      "category": "古董",
+      "rarity": 3,
+      "actualValue": 6970996,
+      "estimatedValue": 6317590,
+      "marketHeat": 0.5333637049894194,
+      "hints": [
+        "表面似乎有岁月的痕迹"
+      ],
+      "startingPrice": 3087820
+    },
+    "currentPrice": 3087820,
+    "bidders": [
+      {
+        "type": "conservative",
+        "name": "保守收藏家",
+        "description": "举止优雅，对低价物品特别关注",
+        "personality": {
+          "priceThreshold": 0.5,
+          "rarityPreference": [
+            1,
+            2,
+            3
+          ],
+          "aggressiveness": 0.3,
+          "maxBidMultiplier": 1.2
+        },
+        "id": "a170aa51-7f34-4770-b7e9-80c67e8c9867",
+        "active": true
+      },
+      {
+        "type": "wealthy",
+        "name": "疯狂富豪",
+        "description": "出手阔绰，对稀有物品情有独钟",
+        "personality": {
+          "priceThreshold": 0.9,
+          "rarityPreference": [
+            4,
+            5
+          ],
+          "aggressiveness": 0.8,
+          "maxBidMultiplier": 2
+        },
+        "id": "5425b919-2217-45b9-8078-2d5f3f65a506",
+        "active": true
+      }
+    ],
+    "itemsWon": [],
+    "bidHistory": []
+  }
+}
